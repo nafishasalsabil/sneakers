@@ -1,0 +1,13 @@
+<section class="arrivals">
+  <h2>Step into Style with New Arrivals!</h2>
+  <div class="grid">
+    @for(product of arrivals;track $index){
+      <div class="card">
+        <img [src]="product.img" alt="{{ product.name }}" />
+        <h3>{{ product.name }}</h3>
+        <p class="price">{{ product.price }}</p>
+      </div>
+    }
+
+  </div>
+</section>

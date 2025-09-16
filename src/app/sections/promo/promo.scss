@@ -1,0 +1,23 @@
+.promo {
+  padding: 4rem 2rem;
+  background: linear-gradient(90deg, #d6e4ff, #f6e1ff);
+  text-align: center;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 700;
+
+    .game {
+      color: orange;
+    }
+
+    .life {
+      color: limegreen;
+    }
+  }
+
+  p {
+    margin-top: 1rem;
+    color: #444;
+  }
+}

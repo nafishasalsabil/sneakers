@@ -1,0 +1,12 @@
+<section class="popular">
+  <h2>Popular Product</h2>
+  <p-carousel [value]="products" [numVisible]="3" [numScroll]="1">
+    <ng-template pTemplate="item" let-product>
+      <div class="product-card">
+        <img [src]="product.img" alt="{{ product.name }}" />
+        <h3>{{ product.name }}</h3>
+        <p class="price">{{ product.price }}</p>
+      </div>
+    </ng-template>
+  </p-carousel>
+</section>

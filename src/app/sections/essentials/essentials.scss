@@ -1,0 +1,26 @@
+.essentials {
+  padding: 4rem 2rem;
+  text-align: center;
+
+  h2 {
+    font-size: 2rem;
+    font-weight: 700;
+
+    span {
+      color: orange;
+    }
+  }
+
+  p {
+    margin-top: 1rem;
+    color: #555;
+  }
+
+  .features {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    font-weight: 500;
+  }
+}

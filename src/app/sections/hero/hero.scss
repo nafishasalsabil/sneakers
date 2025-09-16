@@ -1,0 +1,30 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem 2rem;
+
+  .hero-text {
+    max-width: 50%;
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+
+      span {
+        color: orange;
+      }
+    }
+
+    p {
+      margin-top: 1rem;
+      color: #666;
+      max-width: 400px;
+    }
+  }
+
+  .hero-image img {
+    max-width: 500px;
+  }
+}
